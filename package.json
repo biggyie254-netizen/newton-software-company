@@ -1,0 +1,30 @@
+{
+  "name": "newton-software-company",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Professional website and lead-management application for Newton Software Company",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "db:migrate": "node src/database/migrate.js",
+    "db:create-admin": "node src/database/create-admin.js",
+    "email:test": "node scripts/email-test-runner.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "connect-pg-simple": "^10.0.0",
+    "dotenv": "^16.6.1",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.2.1",
+    "express-session": "^1.18.2",
+    "helmet": "^8.1.0",
+    "nodemailer": "^11.4.1",
+    "pg": "^8.16.3",
+    "uuid": "^11.1.0"
+  }
+}

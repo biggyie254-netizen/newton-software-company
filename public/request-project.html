@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Submit a project enquiry or consultation request to Newton Software Company.">
+    <title>Request a Project | Newton Software Company</title>
+    <link rel="stylesheet" href="/css/style.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" href="/"><span class="brand-mark" aria-hidden="true">N</span><span>Newton Software Company</span></a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span class="sr-only">Toggle navigation</span><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span></button>
+        <nav id="primary-nav" aria-label="Primary navigation"><a href="/">Home</a><a href="/services.html">Services</a><a href="/portfolio.html">Portfolio</a><a href="/about.html">About</a><a href="/contact.html">Contact</a><a class="button button-small" href="/request-project.html" aria-current="page">Request a project</a></nav>
+      </div>
+    </header>
+    <main id="main-content">
+      <section class="page-hero">
+        <div class="container">
+          <p class="eyebrow">Project enquiry</p>
+          <h1>Tell us about the problem you want to solve.</h1>
+          <p>Fields marked required are necessary to review the request. A preferred date is a request, not confirmation.</p>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container form-layout">
+          <div>
+            <h2>Before you submit</h2>
+            <ul class="check-list"><li>Provide enough detail for a useful initial conversation.</li><li>Include a realistic budget range if you have one.</li><li>Do not include passwords, payment details, or sensitive personal data.</li></ul>
+            <div class="privacy-card"><h3>Privacy and consent</h3><p>Your submitted information will be used to review and respond to this enquiry. <a href="/privacy.html">Review the privacy notice</a> before consenting. Data handling must comply with applicable law, including Kenya's Data Protection Act where relevant.</p></div>
+          </div>
+          <form id="project-form" action="/api/enquiries" method="post" novalidate>
+            <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
+            <div class="honeypot" aria-hidden="true">
+              <label for="website">Leave this field empty</label>
+              <input id="website" name="website" tabindex="-1" autocomplete="off">
+            </div>
+            <div class="field-grid">
+              <div class="field"><label for="full-name">Full name <span aria-hidden="true">*</span></label><input id="full-name" name="fullName" autocomplete="name" maxlength="120" required></div>
+              <div class="field"><label for="email">Email address <span aria-hidden="true">*</span></label><input id="email" name="email" type="email" autocomplete="email" maxlength="254" required></div>
+              <div class="field"><label for="phone">Phone or WhatsApp number <span aria-hidden="true">*</span></label><input id="phone" name="phone" type="tel" autocomplete="tel" maxlength="30" required></div>
+              <div class="field"><label for="company">Company name</label><input id="company" name="companyName" autocomplete="organization" maxlength="160"></div>
+              <div class="field"><label for="service">Service required <span aria-hidden="true">*</span></label><select id="service" name="service" required><option value="">Select a service</option><option>Website design and development</option><option>Web application development</option><option>Custom software development</option><option>Business process automation</option><option>CRM and customer management systems</option><option>Inventory and business management systems</option><option>Digital solutions and integrations</option><option>Other / need guidance</option></select></div>
+              <div class="field"><label for="budget">Budget range</label><select id="budget" name="budgetRange"><option value="">Prefer not to say</option><option>Under USD 1,000</option><option>USD 1,000–5,000</option><option>USD 5,000–10,000</option><option>USD 10,000+</option><option>To be discussed</option></select></div>
+              <div class="field field-full"><label for="description">Project description <span aria-hidden="true">*</span></label><textarea id="description" name="projectDescription" rows="6" maxlength="5000" required></textarea></div>
+              <div class="field"><label for="consultation-date">Preferred consultation date <span aria-hidden="true">*</span></label><input id="consultation-date" name="preferredConsultationDate" type="date" required><small>Request only; it is not a confirmed appointment.</small></div>
+              <div class="field"><label for="contact-method">Preferred contact method <span aria-hidden="true">*</span></label><select id="contact-method" name="preferredContactMethod" required><option value="">Select a method</option><option>Email</option><option>Phone</option><option>WhatsApp</option></select></div>
+            </div>
+            <div class="consent"><input id="privacy-consent" name="privacyConsent" type="checkbox" value="true" required><label for="privacy-consent">I consent to Newton Software Company using these details to review and respond to my enquiry, in accordance with the <a href="/privacy.html">privacy notice</a>. <span aria-hidden="true">*</span></label></div>
+            <button class="button" type="submit">Submit project request</button>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer"><div class="container footer-bottom"><small>&copy; <span data-current-year></span> Newton Software Company.</small></div></footer>
+    <script src="/js/main.js"></script>
+  </body>
+</html>

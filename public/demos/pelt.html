@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="PELT Security management dashboard demonstration using sample data.">
+    <title>PELT Security Dashboard Demonstration</title>
+    <link rel="stylesheet" href="/css/style.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" href="/"><span class="brand-mark" aria-hidden="true">N</span><span>Newton Software Company</span></a>
+        <a class="text-link" href="/portfolio.html#pelt-demo">Back to portfolio</a>
+      </div>
+    </header>
+    <main id="main-content" class="demo-main">
+      <div class="demo-shell">
+        <aside class="demo-sidebar" aria-label="Demonstration navigation">
+          <strong>PELT SECURITY</strong>
+          <span>Demonstration only</span>
+          <a href="#overview" aria-current="page">Overview</a>
+          <a href="#incidents">Incidents</a>
+          <a href="#personnel">Personnel</a>
+          <a href="#reports">Reports</a>
+        </aside>
+        <div class="demo-content">
+          <div class="demo-heading"><div><p class="eyebrow">Sample data</p><h1 id="overview">Security operations overview</h1></div><span class="demo-badge">DEMO</span></div>
+          <div class="metric-grid">
+            <article><span>Open incidents</span><strong>12</strong><small>Sample value</small></article>
+            <article><span>Personnel on duty</span><strong>48</strong><small>Sample value</small></article>
+            <article><span>Sites monitored</span><strong>9</strong><small>Sample value</small></article>
+            <article><span>Resolved this month</span><strong>37</strong><small>Sample value</small></article>
+          </div>
+          <section class="demo-panel" id="incidents">
+            <h2>Recent incidents</h2>
+            <div class="table-wrap">
+              <table><thead><tr><th>Reference</th><th>Location</th><th>Severity</th><th>Status</th></tr></thead><tbody><tr><td>PEL-001</td><td>Sample site A</td><td>Medium</td><td>Investigating</td></tr><tr><td>PEL-002</td><td>Sample site B</td><td>Low</td><td>Resolved</td></tr><tr><td>PEL-003</td><td>Sample site C</td><td>High</td><td>Escalated</td></tr></tbody></table>
+            </div>
+          </section>
+          <div class="demo-two-column">
+            <section class="demo-panel" id="personnel"><h2>Personnel status</h2><p>On duty: <strong>48</strong></p><p>Available: <strong>31</strong></p><p>Off duty: <strong>17</strong></p></section>
+            <section class="demo-panel" id="reports"><h2>Reporting</h2><p>Sample reporting modules can summarize incidents, staffing, and site activity.</p></section>
+          </div>
+          <p class="notice">All records and values are fictional sample data. This demonstration does not represent a real client deployment or live security system.</p>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
