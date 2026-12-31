@@ -9,7 +9,7 @@
     "dev": "node --watch server.js",
     "db:migrate": "node src/database/migrate.js",
     "db:create-admin": "node src/database/create-admin.js",
-    "email:test": "node scripts/email-test-runner.js",
+    "email:test": "node scripts/email-check.cjs",
     "test": "node --test"
   },
   "engines": {
